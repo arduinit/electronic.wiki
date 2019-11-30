@@ -40,6 +40,14 @@ Its unit is the Ampere (A).
 
 The intensity can be calculated using the Ohm law.
 
+### What is a resistance ?
+
+In an electric circuit the resistance is like a bottleneck in some other systems (hydraulic, pneumatic, etc...), it's the restrictions with which the current moves in the circuit (like road signs on the circuit).
+
+Its unit is the Ohm (Ω).
+
+The intensity can be calculated using the Ohm law.
+
 ### What is a power ?
 
 In an electric circuit the power is the energetic leak like if having leak in some other systems (hydraulic, pneumatic, etc...), it's the the quantity of energy which is lost when current moves in the circuit (like the fuel consumption in a vehicle).
