@@ -46,7 +46,7 @@ In an electric circuit the resistance is like a bottleneck in some other systems
 
 Its unit is the Ohm (Ω).
 
-The intensity can be calculated using the Ohm law.
+The resistance can be calculated using the Ohm law.
 
 ### What is a power ?
 
