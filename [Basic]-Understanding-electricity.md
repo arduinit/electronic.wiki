@@ -5,7 +5,7 @@ This page aims to explain what the electricity really is.
 To make it understandable by everyone, lets consider that our electric circuit is like a race loop for vehicles.
 
 * [What is electricity ?](#what-is-electricity)
-   * [What is a circuit ?](#what-is-a circut)
+   * [What is a circuit ?](#what-is-a-circuit)
    * [What is voltage ?](#what-is-electricity)
    * [What is current ?](#what-is-electricity)
    * [What is power ?](#what-is-electricity)
